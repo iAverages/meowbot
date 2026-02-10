@@ -7,4 +7,4 @@ binding = "DB"
 database_name = "meowbot-db"
 database_id = "10cda720-d65f-4b8b-ad52-bdd108142aa9"
 
-# No public vars needed - all sensitive data is in secrets
+# All sensitive data stored in secrets (set via wrangler secret put)
